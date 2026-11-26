@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Redaction:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Redaction:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body {
+    background-color: rgb(6, 6, 55);
+    margin: 0;
+    padding: 0;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+header {
+    background-color: rgb(6, 6, 59);
+     border-radius: 30px 30px 30px 30px;
+    padding: 35px 0;
+    text-align: center;
+    padding: 35px;
+}
+
+
+.menu-principal nav{
+    margin-top: 24px;
+    
+
+}
+
+
+.menu-principal ul{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    list-style: none;
+
+}
+
+.menu-link{
+    display: inline-block;
+    text-transform: none;
+    color:white;
+    background-color: rgb(32, 32, 197);
+    padding: 12px 22px;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.menu-link:hover{
+    background-color: goldenrod;
+    color: white;
+    transform: translate(-4px);
+}
+
+
+header h1 {
+    color: white;
+    font-family: 'Redação';
+    font-size: 45px;
+}
+
+header p {
+    color: white;
+}
